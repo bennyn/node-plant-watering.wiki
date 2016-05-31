@@ -5,3 +5,4 @@
 - https://www.hackster.io/bdettmer/make-it-rain-7c31df
 - https://www.hackster.io/johnnyman727/climate-logging-over-mqtt-8f5bcd
 - https://www.hackster.io/ehannum/tessel-greenhouse-d23202
+- [I2C-Konfiguration und -Programmierung](http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html)
