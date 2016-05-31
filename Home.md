@@ -1,3 +1,7 @@
 - http://wemakethings.net/chirp/
 - http://maxogden.com/tessel-powered-plant-watering-system.html
 - https://tessel.io/modules
+- http://forum.espruino.com/conversations/270246/
+- https://www.hackster.io/bdettmer/make-it-rain-7c31df
+- https://www.hackster.io/johnnyman727/climate-logging-over-mqtt-8f5bcd
+- https://www.hackster.io/ehannum/tessel-greenhouse-d23202
