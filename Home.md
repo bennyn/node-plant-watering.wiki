@@ -1,0 +1,3 @@
+- http://wemakethings.net/chirp/
+- http://maxogden.com/tessel-powered-plant-watering-system.html
+- https://tessel.io/modules
