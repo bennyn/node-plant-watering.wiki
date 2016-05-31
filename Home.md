@@ -8,3 +8,4 @@
 - [I2C-Konfiguration und -Programmierung](http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html)
 - [A Web Developer's Guide to Communication Protocols (SPI, I2C, UART, GPIO)](https://tessel.io/blog/108840925797/a-web-developers-guide-to-communication-protocols)
 - https://www.tindie.com/products/miceuz/i2c-soil-moisture-sensor/
+- https://www.hackster.io/SarahAl-Mutlaq/soil-moisture-sensor-hookup-guide-08d1f1
